@@ -10,7 +10,6 @@ const resources = [
     description: 'Problem solving and algorithm practice.',
     link: 'https://leetcode.com/u/lingarobotics/',
     icon: '/images/leetcode.webp',
-    hidden: true, // Hidden for now
   },
   {
     title: 'Learn With Linga (Instagram)',
