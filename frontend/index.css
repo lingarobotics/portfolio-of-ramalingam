@@ -938,7 +938,7 @@ body {
   color: var(--chalk) !important;
 }
 
-.theme-brutalist #hero a[class*='bg-[#202a29]'] {
+.theme-brutalist #hero a[class*='bg-[#a45f43]'] {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--ink);
@@ -951,7 +951,7 @@ body {
   color: var(--chalk) !important;
 }
 
-.theme-brutalist #hero a[class*='bg-[#202a29]'] {
+.theme-brutalist #hero a[class*='bg-[#a45f43]'] {
   color: var(--ink);
 }
 
