@@ -10,16 +10,16 @@
 }
 
 .theme-brutalist {
-  --paper: #e9e7dc;
-  --chalk: #f7f5eb;
-  --ink: #171a17;
-  --ink-soft: #3c433d;
-  --ink-muted: #596157;
-  --paper-warm: #d6d4c8;
+  --paper: #f7f5eb;
+  --chalk: #fffef9;
+  --ink: #111411;
+  --ink-soft: #272c27;
+  --ink-muted: #3b433c;
+  --paper-warm: #e8e5d8;
   --accent: #c8ff00;
   --accent-blue: #4f7dff;
-  --line: #171a17;
-  --surface: #fffdf4;
+  --line: #111411;
+  --surface: #fffef9;
   --surface-dark: #252a25;
   background-color: var(--paper);
   color: var(--ink);
@@ -610,7 +610,7 @@ body {
 .theme-brutalist {
   line-height: 1.6;
   background-color: var(--paper) !important;
-  background-image: linear-gradient(rgba(23, 26, 23, 0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(23, 26, 23, 0.045) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(17, 20, 17, 0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(17, 20, 17, 0.07) 1px, transparent 1px);
   background-size: 32px 32px;
   color: var(--ink) !important;
 }
@@ -729,7 +729,7 @@ body {
 
 .theme-brutalist main {
   background-color: var(--paper);
-  background-image: linear-gradient(rgba(23, 26, 23, 0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(23, 26, 23, 0.045) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(17, 20, 17, 0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(17, 20, 17, 0.07) 1px, transparent 1px);
   background-size: 32px 32px;
 }
 
