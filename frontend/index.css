@@ -102,16 +102,16 @@ body {
   position: absolute;
   display: none;
   color: var(--chalk);
-  opacity: 0.32;
-  mix-blend-mode: screen;
+  opacity: 0.36;
+  mix-blend-mode: difference;
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 0.72rem;
+  font-size: 0.88rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   white-space: nowrap;
 }
 
-@media (min-width: 768px) and (min-height: 600px) {
+@media (min-width: 640px) {
   .ambient-identity {
     display: block;
   }
@@ -143,7 +143,7 @@ body {
   50% { transform: rotate(var(--ambient-rotation)) translateX(10px); }
 }
 
-@media (min-width: 768px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
+@media (min-width: 640px) and (prefers-reduced-motion: no-preference) {
   .ambient-identity__label--left {
     animation: ambient-float-left 52s ease-in-out infinite;
   }
