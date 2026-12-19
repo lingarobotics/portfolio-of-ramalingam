@@ -32,7 +32,7 @@ export default function EngineeringThoughtDetailPage() {
 
           <Link
             to="/engineering-thoughts"
-            className="mt-8 inline-flex rounded-2xl border border-cyan-400/20 bg-cyan-400/10 px-6 py-3 text-sm font-medium text-cyan-200 transition-all duration-300 hover:border-cyan-300/40 hover:bg-cyan-300/15 hover:text-white"
+            className="mt-8 inline-flex rounded-none border border-[#c8ff00] bg-[#171a17] px-6 py-3 text-sm font-medium text-[#f7f5eb] transition-all duration-300 hover:bg-[#252a25]"
           >
             Back to Thoughts
           </Link>
@@ -140,7 +140,7 @@ export default function EngineeringThoughtDetailPage() {
               href={thought.blogUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-2xl border border-cyan-400/20 bg-cyan-400/10 px-6 py-3 text-sm font-medium text-cyan-200 transition-all duration-300 hover:border-cyan-300/40 hover:bg-cyan-300/15 hover:text-white"
+              className="inline-flex items-center gap-2 rounded-none border border-[#c8ff00] bg-[#171a17] px-6 py-3 text-sm font-medium text-[#f7f5eb] transition-all duration-300 hover:bg-[#252a25]"
             >
               Open Blogs of Linga
 
