@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import Home from './pages/Home'
 import AcademicPerformanceSummaryPage from './pages/AcademicPerformanceSummaryPage'
@@ -37,6 +37,24 @@ import ProfessionalCertificateJourneyPage from './pages/professional-certificate
 import CourseLearningRecordPage from './pages/professional-certificate/CourseLearningRecordPage'
 import ResumePage from './pages/ResumePage'
 import IntentGateway from './components/IntentGateway'
+
+const ambientGlyphs = ['< />', '{ }', '=>', '[]', '!=', '&&', '::', 'git', 'API', 'SQL', '0x', '101', 'null', 'async', 'commit']
+
+function createAmbientTokens(pathname) {
+  const firstSide = Math.random() < 0.5 ? 'left' : 'right'
+  const sides = pathname === '/'
+    ? [firstSide, firstSide === 'left' ? 'right' : 'left']
+    : [firstSide]
+
+  return sides.map((side) => ({
+    side,
+    top: Math.round(24 + Math.random() * 42),
+    rotation: Math.random() < 0.5 ? -90 : 90,
+    text: Math.random() < 0.015
+      ? 'linga.engineer'
+      : ambientGlyphs[Math.floor(Math.random() * ambientGlyphs.length)],
+  }))
+}
 
 function App() {
   const { pathname } = useLocation()
@@ -164,21 +182,20 @@ function App() {
     setIntentChoice(choice)
   }
 
-  const ambientLayout = pathname === '/'
-    ? 'home'
-    : pathname.startsWith('/engineering-thoughts')
-      ? 'thoughts'
-      : pathname.startsWith('/blogs')
-        ? 'blogs'
-        : pathname.length % 2 === 0
-          ? 'left'
-          : 'right'
+  const ambientTokens = useMemo(() => createAmbientTokens(pathname), [pathname])
 
   return (
     <div className="theme-brutalist relative isolate flex min-h-screen flex-col bg-[#fafaf8] text-[#111111]">
-      <div className="ambient-identity" data-layout={ambientLayout} aria-hidden="true">
-        <span className="ambient-identity__label ambient-identity__label--left">linga.engineer</span>
-        <span className="ambient-identity__label ambient-identity__label--right">linga.engineer</span>
+      <div className="ambient-identity" aria-hidden="true">
+        {ambientTokens.map((token, index) => (
+          <span
+            key={`${token.side}-${index}`}
+            className={`ambient-identity__label ambient-identity__label--${token.side}`}
+            style={{ top: `${token.top}%`, '--ambient-rotation': `${token.rotation}deg` }}
+          >
+            {token.text}
+          </span>
+        ))}
       </div>
       <SplashScreen
         isVisible={showSplash}

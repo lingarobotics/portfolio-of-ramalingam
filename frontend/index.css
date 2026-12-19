@@ -116,54 +116,39 @@ body {
     display: block;
   }
 
-  .ambient-identity[data-layout='home'] .ambient-identity__label--left,
-  .ambient-identity[data-layout='left'] .ambient-identity__label--left,
-  .ambient-identity[data-layout='thoughts'] .ambient-identity__label--left,
-  .ambient-identity[data-layout='right'] .ambient-identity__label--right,
-  .ambient-identity[data-layout='blogs'] .ambient-identity__label--right {
+  .ambient-identity__label {
     display: block;
   }
 
   .ambient-identity__label--left {
-    top: 50%;
     left: 4px;
-    transform: rotate(-90deg);
+    transform: rotate(var(--ambient-rotation));
     transform-origin: top left;
   }
 
   .ambient-identity__label--right {
-    top: 50%;
     right: 4px;
-    transform: rotate(90deg);
+    transform: rotate(var(--ambient-rotation));
     transform-origin: top right;
   }
-
-  .ambient-identity[data-layout='home'] .ambient-identity__label--left { top: 42%; }
-  .ambient-identity[data-layout='home'] .ambient-identity__label--right { top: 30%; }
-  .ambient-identity[data-layout='thoughts'] .ambient-identity__label--left { top: 68%; }
-  .ambient-identity[data-layout='blogs'] .ambient-identity__label--right { top: 34%; }
 }
 
 @keyframes ambient-float-left {
-  0%, 100% { transform: rotate(-90deg) translateX(0); }
-  50% { transform: rotate(-90deg) translateX(10px); }
+  0%, 100% { transform: rotate(var(--ambient-rotation)) translateX(0); }
+  50% { transform: rotate(var(--ambient-rotation)) translateX(10px); }
 }
 
 @keyframes ambient-float-right {
-  0%, 100% { transform: rotate(90deg) translateX(0); }
-  50% { transform: rotate(90deg) translateX(10px); }
+  0%, 100% { transform: rotate(var(--ambient-rotation)) translateX(0); }
+  50% { transform: rotate(var(--ambient-rotation)) translateX(10px); }
 }
 
 @media (min-width: 768px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
-  .ambient-identity[data-layout='home'] .ambient-identity__label--left,
-  .ambient-identity[data-layout='left'] .ambient-identity__label--left,
-  .ambient-identity[data-layout='thoughts'] .ambient-identity__label--left {
+  .ambient-identity__label--left {
     animation: ambient-float-left 52s ease-in-out infinite;
   }
 
-  .ambient-identity[data-layout='home'] .ambient-identity__label--right,
-  .ambient-identity[data-layout='right'] .ambient-identity__label--right,
-  .ambient-identity[data-layout='blogs'] .ambient-identity__label--right {
+  .ambient-identity__label--right {
     animation: ambient-float-right 52s ease-in-out -26s infinite;
   }
 }
