@@ -755,7 +755,8 @@ body {
   border: 3px solid var(--ink) !important;
   border-left: 10px solid var(--accent) !important;
   border-radius: 0 !important;
-  background: var(--chalk) !important;
+  background: var(--ink) !important;
+  color: var(--chalk) !important;
   box-shadow: 8px 8px 0 var(--ink) !important;
   padding: 2rem;
 }
@@ -781,9 +782,12 @@ body {
 
 .theme-brutalist main article {
   border: 2px solid var(--ink);
-  background-color: var(--chalk);
   box-shadow: 6px 6px 0 var(--ink);
   transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.theme-brutalist main article:not([class*='bg-']) {
+  background-color: var(--chalk);
 }
 
 .theme-brutalist .blog-card article:hover,
@@ -850,6 +854,10 @@ body {
 .theme-brutalist #github .section-content.mt-8 [class*='bg-white'] {
   border: 2px solid var(--ink);
   box-shadow: 4px 4px 0 var(--ink);
+}
+
+.theme-brutalist #github .section-content.mt-8 :is(p, span, strong) {
+  color: var(--ink) !important;
 }
 
 .theme-brutalist #hero {
