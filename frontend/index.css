@@ -425,26 +425,20 @@ a {
   [class~='bg-slate-900/70'],
   [class~='bg-slate-900/80']
 ) {
-  background-color: var(--paper) !important;
+  background-color: var(--ink) !important;
+  color: var(--chalk) !important;
+  background-image: none !important;
 }
 
 .theme-brutalist :is(
-  [class~='bg-slate-950'],
-  [class~='bg-slate-950/50'],
-  [class~='bg-slate-950/55'],
-  [class~='bg-slate-950/60'],
-  [class~='bg-slate-950/65'],
-  [class~='bg-slate-950/70'],
-  [class~='bg-slate-950/75'],
-  [class~='bg-slate-950/80'],
-  [class~='bg-slate-950/90'],
   [class~='bg-slate-900/40'],
   [class~='bg-slate-900/55'],
   [class~='bg-slate-900/60'],
   [class~='bg-slate-900/70'],
   [class~='bg-slate-900/80']
 ) {
-  background-color: var(--paper) !important;
+  background-color: var(--surface-dark) !important;
+  color: var(--chalk) !important;
   background-image: none !important;
 }
 
@@ -496,10 +490,6 @@ a {
 .theme-brutalist a[href]:not(:is([class*='border'], [class*='bg-'])):hover,
 .theme-brutalist a[href]:not(:is([class*='border'], [class*='bg-'])):focus-visible {
   text-decoration-color: var(--ink);
-}
-
-.theme-brutalist :is(.shadow, [class*='shadow-']:not([class*='shadow-['])) {
-  box-shadow: 8px 8px 0 rgba(17, 17, 17, 0.08) !important;
 }
 
 .theme-brutalist .rounded-full {
@@ -657,7 +647,7 @@ body {
   border-radius: 0 !important;
 }
 
-.theme-brutalist :is([class*='shadow-'], .shadow) {
+.theme-brutalist :is([class~='shadow'], [class~='shadow-sm'], [class~='shadow-md'], [class~='shadow-lg'], [class~='shadow-xl'], [class~='shadow-2xl'], [class~='shadow-inner'], [class~='shadow-black/20']) {
   box-shadow: 6px 6px 0 var(--ink) !important;
 }
 

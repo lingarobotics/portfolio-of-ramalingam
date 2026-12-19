@@ -260,7 +260,7 @@ function App() {
         <span className="hidden sm:inline">{isMusicEnabled ? 'On' : 'Off'}</span>
       </button>
 
-      <footer className="border-t border-[#111111] bg-[#f5f5ef] px-4 py-4 text-center text-sm leading-relaxed text-[#f7f5eb] sm:text-base">
+      <footer className="border-t border-[#111111] bg-[#111111] px-4 py-4 text-center text-sm leading-relaxed text-[#f7f5eb] sm:text-base">
         <p className="mx-auto max-w-4xl font-semibold">
           Copyright 2026 Ramalingam Jayavelu, Founder and Builder, LGC Systems. All rights reserved.
         </p>
