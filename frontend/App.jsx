@@ -38,7 +38,7 @@ import CourseLearningRecordPage from './pages/professional-certificate/CourseLea
 import ResumePage from './pages/ResumePage'
 import IntentGateway from './components/IntentGateway'
 
-const ambientGlyphs = ['< />', '{ }', '=>', '[]', '!=', '&&', '::', 'git', 'API', 'SQL', '0x', '101', 'null', 'async', 'commit']
+const ambientGlyphs = ['</>', '{ }', '=>', '[]', '!=', '&&', '::', 'git', 'API', 'SQL', '0x', '101', 'null', 'async', 'commit']
 
 function createAmbientTokens(pathname) {
   const firstSide = Math.random() < 0.5 ? 'left' : 'right'
@@ -46,13 +46,15 @@ function createAmbientTokens(pathname) {
     ? [firstSide, firstSide === 'left' ? 'right' : 'left']
     : [firstSide]
 
-  return sides.map((side) => ({
+  return sides.map((side, index) => ({
     side,
     top: Math.round(24 + Math.random() * 42),
     rotation: Math.random() < 0.5 ? -90 : 90,
-    text: Math.random() < 0.015
-      ? 'linga.engineer'
-      : ambientGlyphs[Math.floor(Math.random() * ambientGlyphs.length)],
+    text: pathname === '/' && index === 0
+      ? '</>'
+      : Math.random() < 0.015
+        ? 'linga.engineer'
+        : ambientGlyphs[Math.floor(Math.random() * ambientGlyphs.length)],
   }))
 }
 
@@ -291,8 +293,8 @@ function App() {
         <span className="hidden sm:inline">{isMusicEnabled ? 'On' : 'Off'}</span>
       </button>
 
-      <footer className="border-t border-[#111111] bg-[#f5f5ef] px-4 py-4 text-center text-xs leading-relaxed text-[#111111] sm:text-sm">
-        <p className="mx-auto max-w-4xl">
+      <footer className="border-t border-[#111111] bg-[#f5f5ef] px-4 py-4 text-center text-sm leading-relaxed text-[#f7f5eb] sm:text-base">
+        <p className="mx-auto max-w-4xl font-semibold">
           Copyright 2026 Ramalingam Jayavelu, Founder and Builder, LGC Systems. All rights reserved.
         </p>
         <p className="mx-auto mt-1 max-w-4xl">

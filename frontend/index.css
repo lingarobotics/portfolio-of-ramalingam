@@ -834,7 +834,7 @@ body {
 
 .theme-brutalist footer {
   position: relative;
-  border-top: 4px solid var(--ink);
+  border-top: 4px solid var(--accent);
   background: var(--ink);
   color: var(--chalk);
   padding-top: 2.5rem;
@@ -1003,9 +1003,18 @@ body {
 .theme-brutalist #hero > div > div:first-child > div:nth-child(6) a { animation-delay: 760ms; }
 
 .theme-brutalist #hero a[class*='border-'] {
-  border: 2px solid var(--chalk);
-  box-shadow: 5px 5px 0 var(--accent);
-  color: var(--chalk);
+  border: 3px solid var(--chalk) !important;
+  background: var(--chalk) !important;
+  box-shadow: 6px 6px 0 var(--accent) !important;
+  color: var(--ink) !important;
+  min-height: 3.25rem;
+}
+
+.theme-brutalist #hero a[class*='border-']:hover {
+  border-color: var(--accent) !important;
+  background: var(--accent) !important;
+  box-shadow: 6px 6px 0 var(--chalk) !important;
+  color: var(--ink) !important;
 }
 
 .theme-brutalist #hero a:not([class*='border-']) {
@@ -1013,9 +1022,10 @@ body {
 }
 
 .theme-brutalist #hero a[class*='bg-[#202a29]'] {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--ink);
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: var(--ink) !important;
+  box-shadow: 6px 6px 0 var(--chalk) !important;
 }
 
 .theme-brutalist :is([class*='bg-slate-950'], [class*='bg-slate-900'], [class*='bg-slate-800'], [class*='bg-slate-700'], [class*='bg-gray-950'], [class*='bg-gray-900'], [class*='bg-zinc-950'], [class*='bg-zinc-900'])[class*='text-slate-50'],
