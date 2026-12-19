@@ -92,7 +92,7 @@ body {
 .ambient-identity {
   position: fixed;
   inset: 0;
-  z-index: 20;
+  z-index: 30;
   display: none;
   overflow: hidden;
   pointer-events: none;
@@ -101,16 +101,17 @@ body {
 .ambient-identity__label {
   position: absolute;
   display: none;
-  color: var(--ink-muted);
-  opacity: 0.14;
+  color: var(--chalk);
+  opacity: 0.32;
+  mix-blend-mode: screen;
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 0.65rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   white-space: nowrap;
 }
 
-@media (min-width: 1280px) and (min-height: 680px) {
+@media (min-width: 768px) and (min-height: 600px) {
   .ambient-identity {
     display: block;
   }
@@ -153,7 +154,7 @@ body {
   50% { transform: rotate(90deg) translateX(10px); }
 }
 
-@media (min-width: 1280px) and (min-height: 680px) and (prefers-reduced-motion: no-preference) {
+@media (min-width: 768px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
   .ambient-identity[data-layout='home'] .ambient-identity__label--left,
   .ambient-identity[data-layout='left'] .ambient-identity__label--left,
   .ambient-identity[data-layout='thoughts'] .ambient-identity__label--left {
