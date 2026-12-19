@@ -35,7 +35,7 @@ function SplashScreen({ isVisible, isFadingOut }) {
 
   return (
     <div
-      className={`fixed inset-0 z-[200] flex items-center justify-center bg-[#f4f2ec] transition-opacity duration-700 ${
+      className={`fixed inset-0 z-[200] flex items-center justify-center bg-[#171a17] transition-opacity duration-700 ${
         isVisible ? 'opacity-100' : 'pointer-events-none opacity-0'
       }`}
       aria-hidden={!isVisible}
@@ -46,22 +46,22 @@ function SplashScreen({ isVisible, isFadingOut }) {
         }`}
       >
         <div className="relative mb-5">
-          <div className="absolute inset-0 rounded-full bg-[#a45f43]/15 blur-2xl animate-pulse" />
+          <div className="absolute inset-0 rounded-full bg-[#c8ff00]/10 blur-2xl" />
           <img
             src="/images/ramalingam-splash.webp"
             alt="Ramalingam Jayavelu"
-            className="relative h-32 w-32 rounded-full border border-[#202a29]/15 object-cover object-top p-1 bg-[#f4f2ec] sm:h-52 sm:w-52"
+            className="relative h-32 w-32 rounded-none border-4 border-[#c8ff00] object-cover object-top p-1 bg-[#252a25] shadow-[8px_8px_0_#f7f5eb] sm:h-52 sm:w-52"
           />
         </div>
 
         <p
-          className={`max-w-2xl px-5 font-[Georgia,'Times_New_Roman',serif] text-base leading-snug text-[#202a29] transition-all duration-700 delay-150 sm:px-4 sm:text-3xl ${
+          className={`max-w-2xl px-5 font-mono text-base font-bold uppercase leading-snug tracking-tight text-[#f7f5eb] transition-all duration-700 delay-150 sm:px-4 sm:text-3xl ${
             isFadingOut ? 'translate-y-3 opacity-0' : 'translate-y-0 opacity-100'
           }`}
         >
-          Hi, I'm <span className="italic text-[#a45f43]">Ramalingam Jayavelu</span>.
+          Hi, I'm <span className="not-italic text-[#c8ff00]">Ramalingam Jayavelu</span>.
           <br />
-          At <span className="italic text-[#a45f43]">LGC Systems</span>, I turn ideas into products.
+          At <span className="not-italic text-[#c8ff00]">LGC Systems</span>, I turn ideas into products.
           <br />
           Take a look around.
         </p>
@@ -71,14 +71,14 @@ function SplashScreen({ isVisible, isFadingOut }) {
             isFadingOut ? 'translate-y-2 opacity-0' : 'translate-y-0 opacity-100'
           }`}
         >
-          <div className="mb-2 flex items-center justify-between text-[11px] uppercase tracking-[0.18em] text-[#202a29]/70 sm:text-xs">
+          <div className="mb-2 flex items-center justify-between font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-[#f7f5eb] sm:text-xs">
             <span>Entering Builder World</span>
             <span>{progress}%</span>
           </div>
 
-          <div className="h-2 overflow-hidden rounded-full bg-[#202a29]/10">
+          <div className="h-3 overflow-hidden border-2 border-[#f7f5eb] bg-[#252a25]">
             <div
-              className="h-full rounded-full bg-[#a45f43] transition-[width] duration-300 ease-out"
+              className="h-full bg-[#c8ff00] transition-[width] duration-300 ease-out"
               style={{ width: `${progress}%` }}
             />
           </div>

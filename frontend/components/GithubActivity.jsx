@@ -12,11 +12,11 @@ const HAS_VALID_CONFIG =
   POLL_INTERVAL_MS > 0
 
 function getCellClass(count) {
-  if (count === 0) return 'border-[#111111]/30 bg-[#fafaf8]'
-  if (count <= 2) return 'border-[#111111]/40 bg-[#e8e8e0]'
-  if (count <= 5) return 'border-[#111111]/50 bg-[#d0d0c8]'
-  if (count <= 9) return 'border-[#111111]/70 bg-[#b8b8b0]'
-  return 'border-[#111111] bg-[#111111]'
+  if (count === 0) return 'border-[#171a17]/30 bg-[#f7f5eb]'
+  if (count <= 2) return 'border-[#171a17]/40 bg-[#e2efb4]'
+  if (count <= 5) return 'border-[#171a17]/55 bg-[#c8ff00]/55'
+  if (count <= 9) return 'border-[#171a17]/75 bg-[#91c900]'
+  return 'border-[#171a17] bg-[#c8ff00]'
 }
 
 function GithubActivity() {
@@ -87,7 +87,7 @@ function GithubActivity() {
           <div
             key={day.date}
             title={`${day.date}: ${day.contributionCount} contributions`}
-            className={`h-3 w-3 rounded-[3px] border ${getCellClass(day.contributionCount)}`}
+            className={`h-3 w-3 border-2 ${getCellClass(day.contributionCount)}`}
           />
         ))}
       </div>
@@ -177,4 +177,3 @@ function GithubActivity() {
 }
 
 export default GithubActivity
-
