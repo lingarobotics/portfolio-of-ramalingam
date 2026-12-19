@@ -5,7 +5,6 @@ import { fetchPublicConfig } from '../lib/publicConfig'
 const FALLBACK_CONTACT_EMAIL = import.meta.env.VITE_CONTACT_EMAIL_FALLBACK || 'contact@linga.engineer'
 
 const systemButtons = [
-  { label: 'LGC Systems', link: 'https://lgcsystems.xyz', primary: true },
   {
     label: 'LGC Concept AI',
     link: 'https://concept-ai.lgcsystems.xyz',
@@ -17,11 +16,11 @@ const systemButtons = [
   {
     label: 'LGC Articulate DevLang',
     link: 'https://articulate-devlang.lgcsystems.xyz',
-  }
-  ,{
+  },
+  {
     label: 'Learn with Linga - Insights',
     link: 'https://learn-with-linga.lgcsystems.xyz',
-  }
+  },
 ]
 
 const baseProfileLinks = [
@@ -76,76 +75,65 @@ function Hero() {
     return [...baseProfileLinks, ...emailEntry]
   }, [contactEmail])
 
-  return (
-    <section id="hero" className="mx-auto w-full max-w-6xl scroll-mt-20 px-4 pb-16 pt-14 sm:px-6 sm:pt-20">
-      <div className="grid items-center gap-10 rounded-none border border-[#111111] bg-white p-6 shadow-[10px_10px_0_rgba(17,17,17,0.08)] lg:grid-cols-[1.25fr_0.9fr] lg:p-10 xl:p-12">
-        <div className="flex flex-col justify-center">
-          <div className="mb-6 inline-flex w-fit items-center gap-3 rounded-none border border-[#111111] bg-[#f5f5ef] px-4 py-2">
-            <img src="/images/lgc-logo.webp" alt="LGC Systems" className="h-7 w-auto" />
-            <span className="text-xs font-semibold uppercase tracking-[0.24em] text-[#111111]">LGC Systems</span>
-          </div>
+  const serif = "font-[Georgia,'Times_New_Roman',serif]"
+  const btnBase =
+    'rounded-sm border px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] transition duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a45f43]'
+  const btnSecondary = `${btnBase} border-[#202a29]/20 bg-transparent text-[#202a29] hover:border-[#a45f43] hover:text-[#a45f43]`
 
-          <div className="mb-6 inline-flex w-fit items-center gap-3 rounded-none border border-[#111111] bg-[#f5f5ef] px-4 py-2">
-            <img src="/images/fevicon-r-logic.svg" alt="Ramalingam Jayavelu" className="h-7 w-auto" />
-            <span className="text-xs font-semibold uppercase tracking-[0.24em] text-[#111111]">My Portfolio</span>
+  return (
+    <section id="hero" className="mx-auto w-full max-w-6xl scroll-mt-20 bg-[#f4f2ec] px-4 pb-20 pt-12 sm:px-6 sm:pt-20 lg:pb-28">
+      <div className="grid items-center gap-12 border-t border-[#202a29]/15 pt-10 lg:grid-cols-[1.35fr_0.85fr] lg:gap-16 lg:pt-14">
+        <div className="flex flex-col justify-center">
+          <div className="mb-10 flex flex-wrap items-center gap-x-8 gap-y-4">
+            <div className="inline-flex w-fit items-center gap-3 border-b border-[#202a29]/15 pb-2">
+              <img src="/images/fevicon-r-logic.svg" alt="Ramalingam Jayavelu" className="h-6 w-auto" />
+              <span className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#202a29]/70">My Portfolio</span>
+            </div>
           </div>
-          <h1 className="max-w-4xl text-balance text-5xl font-black tracking-tight text-[#111111] sm:text-6xl lg:text-7xl xl:text-8xl">
-            Ramalingam Jayavelu
+          <h1 className={`${serif} w-full text-[#202a29]`}>
+            <span className="block">Ramalingam</span>{' '}
+            <span className="block">Jayavelu</span>
           </h1>
-          <p className="mt-5 max-w-3xl text-lg font-semibold text-[#111111] sm:text-xl">
+          <p className="mt-7 max-w-2xl text-base font-medium uppercase tracking-[0.14em] text-[#a45f43] sm:text-lg sm:tracking-[0.1em]">
             Final-year Engineering Student, Founder & Builder - LGC Systems
           </p>
-          <p className="mt-6 max-w-2xl text-balance text-lg leading-relaxed text-[#444444] sm:text-xl">
+          <p className={`${serif} mt-6 max-w-xl text-balance border-l-2 border-[#a45f43]/60 pl-5 text-xl italic leading-relaxed text-[#202a29]/75 sm:text-2xl`}>
             Learning requires investment in effort and time - not currency.
           </p>
 
-          <div className="mt-10 flex flex-wrap items-center gap-3">
+          <div className="mt-12 flex flex-wrap items-center gap-3">
             {systemButtons.map((button) => (
               <a
                 key={button.label}
                 href={button.link}
                 target="_blank"
                 rel="noreferrer"
-                className={`rounded-none border px-5 py-3 text-sm font-semibold uppercase tracking-[0.12em] transition duration-300 ${
-                  button.primary
-                    ? 'border-[#111111] bg-[#111111] text-white shadow-[6px_6px_0_rgba(17,17,17,0.14)] hover:translate-x-[1px] hover:translate-y-[1px] hover:bg-[#2a2a2a]'
-                    : 'border-[#111111] bg-white text-[#111111] shadow-[6px_6px_0_rgba(17,17,17,0.08)] hover:translate-x-[1px] hover:translate-y-[1px] hover:bg-[#f5f5ef]'
-                }`}
+                className={btnSecondary}
               >
                 {button.label}
               </a>
             ))}
-            <Link
-              to="/quick-overview"
-              className="rounded-none border border-[#111111] bg-[#f5f5ef] px-5 py-3 text-sm font-semibold uppercase tracking-[0.12em] text-[#111111] shadow-[6px_6px_0_rgba(17,17,17,0.08)] transition duration-300 hover:translate-x-[1px] hover:translate-y-[1px] hover:bg-white"
-            >
+            <Link to="/quick-overview" className={`${btnBase} border-[#202a29] bg-[#202a29] text-[#f4f2ec] hover:border-[#a45f43] hover:bg-[#a45f43]`}>
               Quick Overview
             </Link>
-            <Link
-              to="/resume"
-              className="rounded-none border border-[#111111] bg-white px-5 py-3 text-sm font-semibold uppercase tracking-[0.12em] text-[#111111] shadow-[6px_6px_0_rgba(17,17,17,0.08)] transition duration-300 hover:translate-x-[1px] hover:translate-y-[1px] hover:bg-[#f5f5ef]"
-            >
+            <Link to="/resume" className={btnSecondary}>
               View Resume
             </Link>
-            <a
-              href="/resume.pdf"
-              download="Ramalingam-Jayavelu-Resume.pdf"
-              className="rounded-none border border-[#111111] bg-white px-5 py-3 text-sm font-semibold uppercase tracking-[0.12em] text-[#111111] shadow-[6px_6px_0_rgba(17,17,17,0.08)] transition duration-300 hover:translate-x-[1px] hover:translate-y-[1px] hover:bg-[#f5f5ef]"
-            >
+            <a href="/resume.pdf" download="Ramalingam-Jayavelu-Resume.pdf" className={btnSecondary}>
               Download Resume
             </a>
           </div>
 
-          <div className="mt-8 flex flex-wrap gap-5 text-sm text-[#444444]">
+          <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-[#202a29]/15 pt-6 text-sm text-[#202a29]/70">
             {profileLinks.map((profile) => (
               <a
                 key={profile.label}
                 href={profile.link}
                 target={profile.link.startsWith('mailto:') ? undefined : '_blank'}
                 rel={profile.link.startsWith('mailto:') ? undefined : 'noreferrer'}
-                className="inline-flex items-center gap-2 underline-offset-4 transition hover:text-[#111111] hover:underline"
+                className="inline-flex items-center gap-2 underline-offset-4 transition hover:text-[#a45f43] hover:underline"
               >
-                <img src={profile.icon} alt="" aria-hidden="true" className="h-4 w-4 rounded-none object-contain" />
+                <img src={profile.icon} alt="" aria-hidden="true" className="h-4 w-4 object-contain" />
                 {profile.label}
               </a>
             ))}
@@ -153,11 +141,14 @@ function Hero() {
         </div>
 
         <div className="flex items-center justify-center lg:justify-end">
-          <img
-            src="/images/ramalingam-portfolio.webp"
-            alt="Ramalingam Jayavelu"
-            className="h-72 w-full max-w-[26rem] rounded-none border border-[#111111] bg-[#f5f5ef] object-contain shadow-[10px_10px_0_rgba(17,17,17,0.1)] sm:h-80 lg:h-[30rem]"
-          />
+          <div className="relative w-full max-w-[26rem]">
+            <div aria-hidden="true" className="absolute -bottom-4 -right-4 hidden h-full w-full border border-[#a45f43]/40 sm:block" />
+            <img
+              src="/images/ramalingam-portfolio.webp"
+              alt="Ramalingam Jayavelu"
+              className="relative h-80 w-full border border-[#202a29]/15 bg-[#ebe7dd] object-contain p-3 sm:h-96 lg:h-[30rem]"
+            />
+          </div>
         </div>
       </div>
     </section>
@@ -165,4 +156,3 @@ function Hero() {
 }
 
 export default Hero
-

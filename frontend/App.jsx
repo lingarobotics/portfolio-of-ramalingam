@@ -165,7 +165,7 @@ function App() {
   }
 
   return (
-    <div className="theme-brutalist flex min-h-screen flex-col bg-[#fafaf8] text-[#111111]">
+    <div className="theme-brutalist relative isolate flex min-h-screen flex-col bg-[#fafaf8] text-[#111111]">
       <SplashScreen
         isVisible={showSplash}
         isFadingOut={isSplashFadingOut}
@@ -176,7 +176,7 @@ function App() {
         onChoose={handleIntentChoice}
       />
 
-      <div className="flex-1">
+      <div className="relative z-10 flex-1">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/academic-performance-summary" element={<AcademicPerformanceSummaryPage />} />
@@ -260,8 +260,8 @@ function App() {
         <span className="hidden sm:inline">{isMusicEnabled ? 'On' : 'Off'}</span>
       </button>
 
-      <footer className="border-t border-[#111111] bg-[#f5f5ef] px-4 py-4 text-center text-xs leading-relaxed text-[#111111] sm:text-sm">
-        <p className="mx-auto max-w-4xl">
+      <footer className="border-t border-[#111111] bg-[#111111] px-4 py-4 text-center text-sm leading-relaxed text-[#f7f5eb] sm:text-base">
+        <p className="mx-auto max-w-4xl font-semibold">
           Copyright 2026 Ramalingam Jayavelu, Founder and Builder, LGC Systems. All rights reserved.
         </p>
         <p className="mx-auto mt-1 max-w-4xl">

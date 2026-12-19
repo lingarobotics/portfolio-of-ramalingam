@@ -16,7 +16,7 @@ export default function ThoughtSlide({ slide }) {
 
       {/* Insight */}
       <div className="mx-auto mt-8 max-w-3xl">
-        <p className="text-center text-lg leading-8 text-slate-300">
+        <p className="border-l-4 border-[#c8ff00] bg-[#f7f5eb] px-6 py-5 text-center text-lg leading-8 text-[#171a17]">
           {slide.insight}
         </p>
       </div>
