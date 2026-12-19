@@ -918,6 +918,10 @@ body {
   color: var(--chalk);
 }
 
+.theme-brutalist #hero a:not([class*='border-']) {
+  color: var(--chalk) !important;
+}
+
 .theme-brutalist #hero a[class*='bg-[#202a29]'] {
   background: var(--accent);
   border-color: var(--accent);
