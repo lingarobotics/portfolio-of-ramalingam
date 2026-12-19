@@ -50,8 +50,8 @@ function createAmbientTokens(pathname) {
     side,
     top: Math.round(24 + Math.random() * 42),
     rotation: Math.random() < 0.5 ? -90 : 90,
-    text: pathname === '/' && index === 0
-      ? '</>'
+    text: pathname === '/'
+      ? (index === 0 ? '< / >' : '{ }')
       : Math.random() < 0.015
         ? 'linga.engineer'
         : ambientGlyphs[Math.floor(Math.random() * ambientGlyphs.length)],

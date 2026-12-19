@@ -101,13 +101,14 @@ body {
 .ambient-identity__label {
   position: absolute;
   display: none;
-  color: var(--chalk);
-  opacity: 0.36;
-  mix-blend-mode: difference;
+  color: var(--ink);
+  opacity: 0.82;
+  mix-blend-mode: normal;
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 0.88rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
+  font-size: clamp(1rem, 1.4vw, 1.25rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-shadow: 1px 1px 0 var(--chalk), -1px -1px 0 var(--chalk), 1px -1px 0 var(--chalk), -1px 1px 0 var(--chalk);
   white-space: nowrap;
 }
 
