@@ -5,7 +5,6 @@ import { fetchPublicConfig } from '../lib/publicConfig'
 const FALLBACK_CONTACT_EMAIL = import.meta.env.VITE_CONTACT_EMAIL_FALLBACK || 'contact@linga.engineer'
 
 const systemButtons = [
-  { label: 'LGC Systems', link: 'https://lgcsystems.xyz', primary: true },
   {
     label: 'LGC Concept AI',
     link: 'https://concept-ai.lgcsystems.xyz',
@@ -17,11 +16,11 @@ const systemButtons = [
   {
     label: 'LGC Articulate DevLang',
     link: 'https://articulate-devlang.lgcsystems.xyz',
-  }
-  ,{
+  },
+  {
     label: 'Learn with Linga - Insights',
     link: 'https://learn-with-linga.lgcsystems.xyz',
-  }
+  },
 ]
 
 const baseProfileLinks = [
@@ -87,11 +86,6 @@ function Hero() {
         <div className="flex flex-col justify-center">
           <div className="mb-10 flex flex-wrap items-center gap-x-8 gap-y-4">
             <div className="inline-flex w-fit items-center gap-3 border-b border-[#202a29]/15 pb-2">
-              <img src="/images/lgc-logo.webp" alt="LGC Systems" className="h-6 w-auto" />
-              <span className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#a45f43]">LGC Systems</span>
-            </div>
-
-            <div className="inline-flex w-fit items-center gap-3 border-b border-[#202a29]/15 pb-2">
               <img src="/images/fevicon-r-logic.svg" alt="Ramalingam Jayavelu" className="h-6 w-auto" />
               <span className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#202a29]/70">My Portfolio</span>
             </div>
@@ -114,16 +108,12 @@ function Hero() {
                 href={button.link}
                 target="_blank"
                 rel="noreferrer"
-                className={
-                  button.primary
-                    ? `${btnBase} border-[#202a29] bg-[#202a29] text-[#f4f2ec] hover:border-[#a45f43] hover:bg-[#a45f43]`
-                    : btnSecondary
-                }
+                className={btnSecondary}
               >
                 {button.label}
               </a>
             ))}
-            <Link to="/quick-overview" className={`${btnBase} border-[#a45f43]/50 bg-[#a45f43]/10 text-[#8a4c33] hover:bg-[#a45f43] hover:text-[#f4f2ec]`}>
+            <Link to="/quick-overview" className={`${btnBase} border-[#202a29] bg-[#202a29] text-[#f4f2ec] hover:border-[#a45f43] hover:bg-[#a45f43]`}>
               Quick Overview
             </Link>
             <Link to="/resume" className={btnSecondary}>
