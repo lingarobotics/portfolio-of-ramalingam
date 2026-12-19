@@ -17,6 +17,7 @@
   --ink-muted: #596157;
   --paper-warm: #d6d4c8;
   --accent: #c8ff00;
+  --accent-blue: #4f7dff;
   --line: #171a17;
   --surface: #fffdf4;
   --surface-dark: #252a25;
@@ -648,7 +649,7 @@ body {
 }
 
 .theme-brutalist :is(button, a, input, textarea, select, summary):focus-visible {
-  outline: 3px solid var(--accent);
+  outline: 3px solid var(--accent-blue);
   outline-offset: 3px;
 }
 
@@ -717,6 +718,7 @@ body {
 
 .theme-brutalist main > section[id]:not(#hero):hover::after {
   transform: rotate(45deg);
+  background: var(--accent-blue);
 }
 
 .theme-brutalist main > section > .section-content:first-child > p:first-child,
@@ -793,7 +795,7 @@ body {
 .theme-brutalist .blog-card article:hover,
 .theme-brutalist main article:hover {
   transform: translate(-3px, -3px);
-  box-shadow: 10px 10px 0 var(--accent) !important;
+  box-shadow: 10px 10px 0 var(--accent-blue) !important;
 }
 
 .theme-brutalist :is(.blogs-kicker, .blog-origin, .blog-detail-origin, .blog-label) {
@@ -822,7 +824,8 @@ body {
 
 .theme-brutalist :is(button, [role='button']):hover {
   transform: translate(-2px, -2px);
-  box-shadow: 7px 7px 0 var(--ink);
+  border-color: var(--accent-blue);
+  box-shadow: 7px 7px 0 var(--accent-blue);
 }
 
 .theme-brutalist :is(button, [role='button']):active {
@@ -836,7 +839,12 @@ body {
 
 .theme-brutalist a[class*='border-']:hover {
   transform: translate(-2px, -2px);
-  box-shadow: 6px 6px 0 var(--accent);
+  border-color: var(--accent-blue);
+  box-shadow: 6px 6px 0 var(--accent-blue);
+}
+
+.theme-brutalist a:not([class*='border-']):hover {
+  color: var(--accent-blue) !important;
 }
 
 .theme-brutalist #github .section-content.mt-8 {
@@ -981,6 +989,7 @@ body {
 .theme-brutalist header.sticky summary:hover {
   color: var(--ink) !important;
   background-color: var(--accent);
+  box-shadow: inset 0 -3px 0 var(--accent-blue);
   text-decoration: none;
 }
 
