@@ -210,14 +210,14 @@ function Contact() {
         )}
       </div>
 
-      <div className="mx-auto mt-10 flex max-w-md items-center justify-center gap-6">
+      <div className="mx-auto mt-10 flex max-w-2xl flex-wrap items-center justify-center gap-3">
         {links.map((link) => (
           <a
             key={link.label}
             href={link.href}
             target={link.href.startsWith('mailto:') ? undefined : '_blank'}
             rel={link.href.startsWith('mailto:') ? undefined : 'noreferrer'}
-            className="inline-flex items-center gap-2 text-sm text-[#444444] transition hover:text-[#111111]"
+            className="inline-flex min-h-12 items-center gap-2 border-2 border-[#111411] bg-[#fffef9] px-4 py-3 text-sm font-semibold text-[#111411] shadow-[4px_4px_0_rgba(17,20,17,0.2)] transition hover:-translate-y-0.5 hover:bg-[#c8ff00]"
           >
             <img
               src={link.icon}

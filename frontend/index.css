@@ -841,6 +841,10 @@ body {
   padding-bottom: 2.5rem;
 }
 
+.theme-brutalist footer p {
+  color: var(--chalk) !important;
+}
+
 .theme-brutalist :is(.blogs-philosophy-card, .blog-card article, .blog-detail-principle-card, .blog-detail-content-card, .blog-detail-read-card, .resume-document-header, .resume-section, .resume-project) {
   border: 2px solid var(--ink);
   background: var(--chalk);
@@ -1026,6 +1030,21 @@ body {
   border-color: var(--accent) !important;
   color: var(--ink) !important;
   box-shadow: 6px 6px 0 var(--chalk) !important;
+}
+
+.theme-brutalist #hero .hero-profile-link {
+  border: 2px solid var(--chalk) !important;
+  background: transparent !important;
+  box-shadow: 4px 4px 0 var(--ink) !important;
+  color: var(--chalk) !important;
+  text-decoration: none;
+}
+
+.theme-brutalist #hero .hero-profile-link:hover {
+  border-color: var(--accent) !important;
+  background: var(--accent) !important;
+  box-shadow: 5px 5px 0 var(--chalk) !important;
+  color: var(--ink) !important;
 }
 
 .theme-brutalist :is([class*='bg-slate-950'], [class*='bg-slate-900'], [class*='bg-slate-800'], [class*='bg-slate-700'], [class*='bg-gray-950'], [class*='bg-gray-900'], [class*='bg-zinc-950'], [class*='bg-zinc-900'])[class*='text-slate-50'],

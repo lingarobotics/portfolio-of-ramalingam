@@ -192,7 +192,7 @@ function App() {
         {ambientTokens.map((token, index) => (
           <span
             key={`${token.side}-${index}`}
-            className={`ambient-identity__label ambient-identity__label--${token.side}`}
+            className={`ambient-identity__label ambient-identity__label--${token.side}${token.text === '</>' ? ' ambient-identity__label--code' : ''}`}
             style={{ top: `${token.top}%`, '--ambient-rotation': `${token.rotation}deg` }}
           >
             {token.text}
@@ -293,8 +293,8 @@ function App() {
         <span className="hidden sm:inline">{isMusicEnabled ? 'On' : 'Off'}</span>
       </button>
 
-      <footer className="border-t border-[#111111] bg-[#f5f5ef] px-4 py-4 text-center text-sm leading-relaxed text-[#f7f5eb] sm:text-base">
-        <p className="mx-auto max-w-4xl font-semibold">
+      <footer className="border-t border-[#c8ff00] bg-[#171a17] px-4 py-5 text-center text-sm leading-relaxed text-[#f7f5eb] sm:text-base">
+        <p className="mx-auto max-w-4xl text-base font-bold sm:text-lg">
           Copyright 2026 Ramalingam Jayavelu, Founder and Builder, LGC Systems. All rights reserved.
         </p>
         <p className="mx-auto mt-1 max-w-4xl">

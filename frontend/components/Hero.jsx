@@ -141,7 +141,7 @@ function Hero() {
                 href={profile.link}
                 target={profile.link.startsWith('mailto:') ? undefined : '_blank'}
                 rel={profile.link.startsWith('mailto:') ? undefined : 'noreferrer'}
-                className="inline-flex items-center gap-2 underline-offset-4 transition hover:text-[#a45f43] hover:underline"
+                className="hero-profile-link inline-flex min-h-11 items-center gap-2 border-2 px-3 py-2 text-sm font-semibold underline-offset-4 transition hover:-translate-y-0.5 hover:underline"
               >
                 <img src={profile.icon} alt="" aria-hidden="true" className="h-4 w-4 object-contain" />
                 {profile.label}
