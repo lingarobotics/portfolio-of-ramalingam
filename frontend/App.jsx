@@ -164,8 +164,22 @@ function App() {
     setIntentChoice(choice)
   }
 
+  const ambientLayout = pathname === '/'
+    ? 'home'
+    : pathname.startsWith('/engineering-thoughts')
+      ? 'thoughts'
+      : pathname.startsWith('/blogs')
+        ? 'blogs'
+        : pathname.length % 2 === 0
+          ? 'left'
+          : 'right'
+
   return (
-    <div className="theme-brutalist flex min-h-screen flex-col bg-[#fafaf8] text-[#111111]">
+    <div className="theme-brutalist relative isolate flex min-h-screen flex-col bg-[#fafaf8] text-[#111111]">
+      <div className="ambient-identity" data-layout={ambientLayout} aria-hidden="true">
+        <span className="ambient-identity__label ambient-identity__label--left">linga.engineer</span>
+        <span className="ambient-identity__label ambient-identity__label--right">linga.engineer</span>
+      </div>
       <SplashScreen
         isVisible={showSplash}
         isFadingOut={isSplashFadingOut}
@@ -176,7 +190,7 @@ function App() {
         onChoose={handleIntentChoice}
       />
 
-      <div className="flex-1">
+      <div className="relative z-10 flex-1">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/academic-performance-summary" element={<AcademicPerformanceSummaryPage />} />
