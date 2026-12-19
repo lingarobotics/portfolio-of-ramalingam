@@ -888,7 +888,7 @@ body {
 
 .theme-brutalist #hero h1 {
   max-width: 11ch;
-  color: #a45f43 !important;
+  color: var(--chalk) !important;
   font-size: clamp(3.5rem, 9vw, 9rem);
   font-weight: 950;
   line-height: 0.82;
@@ -906,8 +906,8 @@ body {
 }
 
 .theme-brutalist #hero p:nth-of-type(2) {
-  border-color: #a45f43;
-  color: #a45f43 !important;
+  border-color: var(--accent);
+  color: var(--accent) !important;
   font-family: 'SFMono-Regular', Consolas, monospace;
   font-style: normal;
   font-weight: 700;
@@ -938,16 +938,10 @@ body {
   color: var(--chalk) !important;
 }
 
-.theme-brutalist #hero a[class*='bg-[#a45f43]'] {
-  background: #a45f43;
-  border-color: #a45f43;
-  color: var(--chalk);
-}
-
-.theme-brutalist #hero a[class*='bg-[#a45f43]']:hover {
-  background: #202a29 !important;
-  border-color: #202a29 !important;
-  color: var(--chalk) !important;
+.theme-brutalist #hero a[class*='bg-[#202a29]'] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--ink);
 }
 
 .theme-brutalist :is([class*='bg-slate-950'], [class*='bg-slate-900'], [class*='bg-slate-800'], [class*='bg-slate-700'], [class*='bg-gray-950'], [class*='bg-gray-900'], [class*='bg-zinc-950'], [class*='bg-zinc-900'])[class*='text-slate-50'],
@@ -957,8 +951,12 @@ body {
   color: var(--chalk) !important;
 }
 
+.theme-brutalist #hero a[class*='bg-[#202a29]'] {
+  color: var(--ink);
+}
+
 .theme-brutalist #hero img[alt='Ramalingam Jayavelu'] {
-  border: 4px solid #a45f43;
+  border: 4px solid var(--chalk);
   background: var(--paper-warm);
   box-shadow: 12px 12px 0 var(--accent);
   animation: reveal-up 750ms 220ms both;
@@ -976,7 +974,7 @@ body {
 }
 
 .theme-brutalist header.sticky {
-  border-bottom: 3px solid #a45f43;
+  border-bottom: 3px solid var(--ink);
   background: var(--chalk) !important;
   backdrop-filter: none;
 }
@@ -989,9 +987,9 @@ body {
 
 .theme-brutalist header.sticky nav a:hover,
 .theme-brutalist header.sticky summary:hover {
-  color: var(--chalk) !important;
-  background-color: #202a29;
-  box-shadow: inset 0 -3px 0 #a45f43;
+  color: var(--ink) !important;
+  background-color: var(--accent);
+  box-shadow: inset 0 -3px 0 var(--accent-blue);
   text-decoration: none;
 }
 
