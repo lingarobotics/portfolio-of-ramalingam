@@ -6,16 +6,18 @@
 @tailwind utilities;
 
 :root {
-  font-family: 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  font-family: Inter, 'Segoe UI', Arial, sans-serif;
 }
 
 .theme-brutalist {
-  --paper: #fafaf8;
-  --ink: #111111;
-  --ink-soft: #444444;
-  --ink-muted: #666666;
-  --paper-warm: #f5f5ef;
-  --accent: #111111;
+  --paper: #f4f2ec;
+  --ink: #202a29;
+  --ink-soft: #4e5a57;
+  --ink-muted: #68736e;
+  --paper-warm: #eae8df;
+  --accent: #a45f43;
+  --line: #d8d8ce;
+  --surface: #faf9f5;
   background-color: var(--paper);
   color: var(--ink);
 }
@@ -483,7 +485,7 @@ a {
 }
 
 .theme-brutalist .rounded-full {
-  border-radius: 0.25rem !important;
+  border-radius: 9999px;
 }
 
 .theme-brutalist :is(button, a, input, textarea, select) {
@@ -519,18 +521,8 @@ a {
 }
 
 @media (max-width: 640px) {
-
   body {
     min-width: 0;
-  }
-
-  .section-atmosphere {
-    overflow: hidden;
-  }
-
-  .section-atmosphere .section-content {
-    padding-left: 1rem;
-    padding-right: 1rem;
   }
 
   .section-atmosphere :is(h1, h2, h3, p, a, dd, li) {
@@ -540,5 +532,186 @@ a {
   .section-atmosphere iframe {
     max-width: 100%;
   }
+}
 
+/* Shared presentation for existing pages and their legacy utility classes. */
+body {
+  background: #f4f2ec;
+  color: #202a29;
+}
+
+.theme-brutalist {
+  line-height: 1.65;
+}
+
+.theme-brutalist :is(h1, h2) {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+
+.theme-brutalist :is(h3, h4, h5, h6) {
+  letter-spacing: -0.01em;
+}
+
+.theme-brutalist :is([class~='bg-[#fafaf8]'], .blogs-page, .blog-detail-page) {
+  background-color: var(--paper);
+}
+
+.theme-brutalist :is([class~='bg-[#f5f5ef]'], [class~='bg-[#f1f1e9]']) {
+  background-color: var(--paper-warm);
+}
+
+.theme-brutalist [class~='bg-white'] {
+  background-color: var(--surface);
+}
+
+.theme-brutalist :is([class~='border-[#111111]'], [class*='border-slate-'], [class*='border-gray-'], [class*='border-zinc-'], [class*='border-cyan-'], [class*='border-emerald-'], [class*='border-teal-'], [class*='border-blue-']) {
+  border-color: var(--line) !important;
+}
+
+.theme-brutalist :is([class*='shadow-'], .shadow) {
+  box-shadow: 0 12px 32px rgba(32, 42, 41, 0.045) !important;
+}
+
+.theme-brutalist :is(button, a, input, textarea, select) {
+  border-radius: 2px !important;
+}
+
+.theme-brutalist :is(a, button, input, textarea, select, summary):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.theme-brutalist :is(input, textarea, select) {
+  background: var(--surface);
+  border-color: #c9cdc4 !important;
+}
+
+.theme-brutalist :is([class~='bg-[#111111]']) {
+  background-color: var(--ink);
+  border-color: var(--ink) !important;
+  color: #fff;
+}
+
+.theme-brutalist :is([class~='bg-[#111111]']):hover {
+  background-color: var(--accent);
+  border-color: var(--accent) !important;
+}
+
+.theme-brutalist .section-atmosphere {
+  overflow: visible;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent;
+  box-shadow: none;
+}
+
+.theme-brutalist main > section:not(#hero) {
+  padding-top: 5.5rem;
+  padding-bottom: 5.5rem;
+}
+
+.theme-brutalist main > section > .section-content:first-child > p:first-child,
+.theme-brutalist main > section > div > p:first-child[class*='uppercase'] {
+  color: var(--accent);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+}
+
+.theme-brutalist :is(#certifications, #professional-certificates, #learning-journey) > div {
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent;
+  box-shadow: none !important;
+  padding: 3rem 0 0;
+}
+
+.theme-brutalist #about .section-content > article {
+  border: 0;
+  border-left: 2px solid var(--accent) !important;
+  background: transparent;
+  box-shadow: none !important;
+  padding: 0 0 0 1.5rem;
+}
+
+.theme-brutalist #about .section-content > div > article {
+  border: 0;
+  border-top: 1px solid var(--line) !important;
+  background: transparent;
+  padding: 1.25rem 0;
+}
+
+.theme-brutalist :is(#products, #learning-sources) > button {
+  border: 0;
+  border-top: 1px solid var(--line) !important;
+  border-bottom: 1px solid var(--line) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 2rem 0;
+}
+
+.theme-brutalist footer {
+  border-color: var(--line);
+  background: #e9e8e0;
+  color: var(--ink-soft);
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.theme-brutalist :is(.blogs-philosophy-card, .blog-card article, .blog-detail-principle-card, .blog-detail-content-card, .blog-detail-read-card) {
+  border-color: var(--line);
+  background: var(--surface);
+  box-shadow: none;
+}
+
+.theme-brutalist .blogs-philosophy-card {
+  border: 0;
+  border-left: 2px solid var(--accent);
+  background: transparent;
+}
+
+.theme-brutalist .blog-card article:hover {
+  background: #eeece4;
+}
+
+.theme-brutalist :is(.blogs-kicker, .blog-origin, .blog-detail-origin, .blog-label) {
+  color: var(--accent);
+}
+
+.theme-brutalist :is(.resume-document-header, .resume-section, .resume-project) {
+  border-color: var(--line);
+}
+
+.theme-brutalist .resume-section h2 {
+  background: var(--ink);
+  color: white;
+  box-shadow: none;
+}
+
+.theme-brutalist :is(.resume-entry, .resume-project-header) {
+  border-color: var(--accent);
+  background: var(--paper-warm);
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+
+  .theme-brutalist main > section:not(#hero) {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .theme-brutalist *, .theme-brutalist *::before, .theme-brutalist *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
