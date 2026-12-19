@@ -96,8 +96,9 @@ function Hero() {
               <span className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#202a29]/70">My Portfolio</span>
             </div>
           </div>
-          <h1 className={`${serif} max-w-4xl text-balance text-5xl font-normal leading-[1.02] tracking-tight text-[#202a29] sm:text-6xl lg:text-7xl xl:text-[5.5rem]`}>
-            Ramalingam Jayavelu
+          <h1 className={`${serif} w-full text-[#202a29]`}>
+            <span className="block">Ramalingam</span>{' '}
+            <span className="block">Jayavelu</span>
           </h1>
           <p className="mt-7 max-w-2xl text-base font-medium uppercase tracking-[0.14em] text-[#a45f43] sm:text-lg sm:tracking-[0.1em]">
             Final-year Engineering Student, Founder & Builder - LGC Systems
