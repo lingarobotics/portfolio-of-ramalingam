@@ -5,18 +5,7 @@ import { fetchPublicConfig } from '../lib/publicConfig'
 const FALLBACK_CONTACT_EMAIL = import.meta.env.VITE_CONTACT_EMAIL_FALLBACK || 'contact@linga.engineer'
 
 const systemButtons = [
-  {
-    label: 'LGC Concept AI',
-    link: 'https://concept-ai.lgcsystems.xyz',
-  },
-  {
-    label: 'LGC LearnLogic CODE',
-    link: 'https://learn-logic-code.lgcsystems.xyz',
-  },
-  {
-    label: 'LGC Articulate DevLang',
-    link: 'https://articulate-devlang.lgcsystems.xyz',
-  },
+  
   {
     label: 'Learn with Linga - Insights',
     link: 'https://learn-with-linga.lgcsystems.xyz',
@@ -87,7 +76,7 @@ function Hero() {
           <div className="mb-10 flex flex-wrap items-center gap-x-8 gap-y-4">
             <div className="inline-flex w-fit items-center gap-3 border-b border-[#202a29]/15 pb-2">
               <img src="/images/fevicon-r-logic.svg" alt="Ramalingam Jayavelu" className="h-6 w-auto" />
-              <span className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#202a29]/70">My Portfolio</span>
+              <span className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#202a29]/70">My Portfolio - The Engineered One</span>
             </div>
           </div>
           <h1 className={`${serif} w-full text-[#202a29]`}>
