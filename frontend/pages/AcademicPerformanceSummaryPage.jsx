@@ -58,7 +58,7 @@ const semester5SubjectResults = [
   { code: 'CMR355', subject: 'Medical Mechatronics', category: 'Professional Elective Papers', grade: 'B+' },
   { code: 'CRA334', subject: 'Agricultural Robotics and Automation', category: 'Professional Elective Papers', grade: 'B+' },
   { code: 'CCS375', subject: 'Web Technologies', category: 'Minor Degree - Integrated Papers', grade: 'A' },
-  { code: 'CCS332', subject: 'App Development', category: 'Minor Degree Papers', grade: 'A' },
+  { code: 'CCS332', subject: 'App Development', category: 'Minor Degree - IntegratedPapers', grade: 'A' },
   { code: 'MX3084', subject: 'Disaster Risk Reduction and Management', category: 'Mandatory Course - Excluded from GPA', grade: 'O' },
   { code: 'NM1110', subject: 'Naan Mudhalvan Paper', category: 'Excluded from GPA', grade: 'O' },
 ]
